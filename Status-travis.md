@@ -1,1 +1,1 @@
-https://travis-ci.org/EddySig/QRMaven.svg?branch=master
+![status](https://travis-ci.org/EddySig/QRMaven.svg?branch=master)
